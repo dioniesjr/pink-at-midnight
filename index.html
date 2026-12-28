@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>For Chichii ♡</title>
+<title>For chichii ♡</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#ffe3ed;color:#95244f;text-align:center;font:17px/1.5 system-ui,sans-serif}
 body:before,body:after{content:"";position:fixed;inset:0;z-index:-2;background:repeating-linear-gradient(90deg,#fff3f650 0 34px,transparent 34px 68px)}
@@ -10,12 +10,57 @@ small{font-weight:650;letter-spacing:1px}h1{font: bold clamp(39px,8vmin,78px)/1 
 svg{overflow:visible}#cake{width:min(99%,58svh,580px);margin:-5px auto 0}
 button{border:none;background:#bd225c;color:white;padding:15px 32px;border-radius:50px;font:bold 17px system-ui;cursor:pointer;box-shadow:0 5px #861b46;transition:transform .2s}button:hover{transform:translateY(-3px)}button:active{transform:translateY(3px)}
 #lights{animation:f 1s infinite alternate;transform-origin:50% 17%}@keyframes f{to{transform:scale(.98,.91)}}.out #lights{opacity:0;transition:opacity .35s}
-dialog{width:min(92%,460px);border:5px double #f796b6;border-radius:25px;background:#fff9f7;padding:22px;color:#802343}dialog::backdrop{background:#76244177}h2{font:italic bold 34px Georgia;margin:0}p{margin:12px auto}dialog button{font-size:15px;margin:6px 0}
+h2{font:italic bold 34px Georgia;margin:0}p{margin:12px auto}
+
+[hidden]{display:none!important}
+#pup{position:absolute;top:14px;left:50%;transform:translateX(-50%);width:min(145px,17svh);height:auto}
+#music{position:absolute;right:10px;top:20px;background:#fff8fa;color:#962049;box-shadow:none;font-size:14px;padding:11px}
+main,section{min-height:100svh;padding:calc(9svh + 34px) 12px 30px;display:flex;flex-direction:column;justify-content:center;align-items:center}
+#cake{width:min(99%,51svh,550px);cursor:pointer;animation:rise 1s both}
+#intro h1{font-style:italic;font-size:clamp(42px,9vmin,80px)}
+#parcel{position:relative;margin:80px 0 35px;background:#ffacc7;width:min(65vw,34svh,320px);aspect-ratio:1.33;box-shadow:inset 0 -12px #f190b0,0 12px 0 #cf597b28;border-radius:10px;animation:bob 2.6s ease-in-out infinite}
+#parcel:before,.lid:before{content:'';position:absolute;inset:0 40%;background:#df316b}
+.lid{position:absolute;inset:-5% -5% 78%;background:#ff88b0;border-radius:9px;box-shadow:0 6px #b32b5933}
+.lid svg{position:absolute;width:65%;bottom:0;left:17%}
+.seal{position:absolute;top:40%;left:50%;transform:translateX(-50%) rotate(-10deg);font:italic bold 25px Georgia;color:#bd225c;background:#fff9f0;padding:9px 19px;border-radius:60%}
+#parcel{animation:none}
+.lid svg{animation:bob 2.6s ease-in-out infinite;transform-origin:bottom}
+#parcel *{pointer-events:none}
+.open .lid{animation:lift .82s both}
+.open #parcel,.out #cake{animation:away .65s .62s both}
+#intro small{font-size:15px;letter-spacing:0}
+#letter article{width:min(95%,440px);padding:36px 22px;background:#fffbf5;border:6px double #ffabc1;transform-origin:bottom;animation:unfold .95s both}
+#letter p{animation:rise .8s .75s both;font:21px/1.45 Georgia}
+#letter p+p{animation-delay:1.35s}
+#letter button{margin-top:24px;animation:rise .6s 2s both}
+main h1,main small{animation:rise .7s both}
+main button{animation:rise .6s .75s both}
+#cake>use[href="#star"]{transform-box:fill-box;transform-origin:center;animation:twinkle 1.6s infinite alternate}
+#cake>use:nth-child(even){animation-delay:-1s}
+#cake>use[href="#sun"]{transform-box:fill-box;transform-origin:center;animation:bloom .8s .52s backwards}
+i{position:fixed;pointer-events:none;z-index:5;font-style:normal;color:#f65e95}
+@keyframes bloom{from{scale:0;rotate:-110deg}}
+@keyframes twinkle{to{scale:.4;opacity:.35}}
+@keyframes bob{50%{translate:0 -10px;rotate:2deg}}
+@keyframes lift{to{translate:15% -240px;rotate:27deg;opacity:0}}
+@keyframes away{to{opacity:0;scale:.45;translate:0 50px}}
+@keyframes rise{from{opacity:0;transform:translateY(35px) scale(.93)}}
+@keyframes unfold{from{opacity:0;transform:perspective(800px) rotateX(-86deg)}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
+<svg id="pup" width="168" height="83" viewBox="0 0 200 100" role="img" aria-label="A little Cinnamoroll sticker">
+<path fill="white" stroke="#8abadd" stroke-width="3" d="M49 33C65 3 136 3 151 33C169 33 213 80 191 89Q171 99 150 56C145 95 55 95 50 56Q29 99 9 89C-13 80 31 33 49 33Z"/>
+<g fill="#63b6ea"><ellipse cx="71" cy="51" rx="5" ry="8"/><ellipse cx="129" cy="51" rx="5" ry="8"/></g><path d="M91 57Q94 65 100 58Q106 65 109 57" fill="none" stroke="#63b6ea" stroke-width="3"/><g fill="#ffb6d0"><ellipse cx="65" cy="65" rx="9" ry="5"/><ellipse cx="135" cy="65" rx="9" ry="5"/></g></svg>
+<button id="music">♫ Sound off</button>
+<section hidden id="intro">
+<h1>for chichii ♡</h1>
+<button id="parcel" aria-label="Unwrap your birthday present">
+<span class="lid"><svg viewBox="0 0 160 80"><g fill="#ed3978" stroke="#bc2157" stroke-width="3"><path d="M80 56C-30-80-12 122 80 65C180 122 190-80 80 56Z"/><path d="M26 32L80 60L134 32" fill="none"/><rect x="65" y="43" width="30" height="30" rx="10"/></g></svg></span><span class="seal">23 ♡</span></button>
+<small>Tap the bow to unwrap your gift</small>
+</section>
 <main>
 <small>♡　December 29, 2026　♡</small>
-<h1>Happy birthday,<em>Chichii!</em></h1>
+<h1>Happy birthday,<em>chichii!</em></h1>
 <svg id="cake" viewBox="0 0 500 415" role="img" aria-label="A pink buttercream cake with sunflower decorations, cherries, satin bows and candles spelling 23">
 <defs>
 <linearGradient id="pink"><stop stop-color="#e87598"/><stop offset=".28" stop-color="#ffb6c9"/><stop offset=".65" stop-color="#ff93b5"/><stop offset="1" stop-color="#db5987"/></linearGradient>
@@ -43,19 +88,15 @@ dialog{width:min(92%,460px);border:5px double #f796b6;border-radius:25px;backgro
 <use href="#bow" x="151" y="230"/><use href="#bow" x="349" y="230"/>
 <use href="#sun" x="250" y="294"/><use href="#sun" x="89" y="314"/><use href="#sun" x="411" y="314"/>
 </svg>
-<button id="wish" hidden>Make a wish &amp; blow ♡</button>
-<noscript>23 looks so good on you. I love you, Chichii. You get the first slice and the last one, too. ♡</noscript>
+<button id="wish" hidden>Blow out the candles ♡</button>
+<noscript>23 looks so good on you. I love you, chichii. You get the first slice and the last one, too. ♡</noscript>
 </main>
-<dialog id="letter" aria-labelledby="title">
-<svg width="168" height="83" viewBox="0 0 200 100" role="img" aria-label="A little Cinnamoroll sticker">
-<path fill="white" stroke="#8abadd" stroke-width="3" d="M49 33C65 3 136 3 151 33C169 33 213 80 191 89Q171 99 150 56C145 95 55 95 50 56Q29 99 9 89C-13 80 31 33 49 33Z"/>
-<g fill="#63b6ea"><ellipse cx="71" cy="51" rx="5" ry="8"/><ellipse cx="129" cy="51" rx="5" ry="8"/></g><path d="M91 57Q94 65 100 58Q106 65 109 57" fill="none" stroke="#63b6ea" stroke-width="3"/><g fill="#ffb6d0"><ellipse cx="65" cy="65" rx="9" ry="5"/><ellipse cx="135" cy="65" rx="9" ry="5"/></g></svg>
-<h2 id="title">Psst, birthday girl…</h2>
-<p>I was going to give you 23 sunflowers, but then I remembered how much you love pink. So I made you a whole little pink world instead.</p>
-<p>You can keep your wish a secret. I’ll tell you mine. I want to be the one annoying you at midnight on every birthday you have.</p>
-<p><strong>I love you, Chichii. ♡</strong><br>Now scoot over. I want a bite.</p>
-<button onclick="letter.close()">Relight the candles</button>
-</dialog>
+<section hidden id="letter">
+<article><h2 tabindex="-1">my sweet chichii ♡</h2>
+<p>23 looks so cute on you.<br>So did 22, but I’m a little biased.</p>
+<p>I hope you get lots of flowers, extra cake, and all the kisses you want from me.</p>
+<p><strong>i love you so much, birthday girl.</strong></p></article>
+<button id="again">One more wish ♡</button></section>
 <script>
 for(let i=0;i<40;i++){
  const t=i*Math.PI/20,x=250+174*Math.cos(t),y=180+44*Math.sin(t)
@@ -63,11 +104,80 @@ for(let i=0;i<40;i++){
  document.getElementById(i<=20?'front':'back').insertAdjacentHTML('beforeend',puff(y)+(i<=20?puff(y+137):''))
 }
 const wish=document.querySelector('#wish'),letter=document.querySelector('#letter')
-wish.hidden=false
+
+const intro=document.querySelector('#intro'),main=document.querySelector('main'),parcel=document.querySelector('#parcel'),music=document.querySelector('#music')
+const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches
+main.hidden=true
+intro.hidden=wish.hidden=false
+let ctx,next,step=0,chosen=false
+function note(n,t,g){
+ const o=ctx.createOscillator(),a=ctx.createGain()
+ o.frequency.value=440*2**((n-69)/12)
+ a.gain.setValueAtTime(0,t)
+ a.gain.linearRampToValueAtTime(g,t+.026)
+ a.gain.exponentialRampToValueAtTime(.0001,t+1.9)
+ o.connect(a).connect(ctx.destination)
+ o.start(t);o.stop(t+2)
+}
+function play(){
+ if(!ctx||ctx.state!=='running')return
+ next=Math.max(next,ctx.currentTime+.02)
+ while(next<ctx.currentTime+.4){
+ const j=step%6,k=Math.floor(step/6)%8
+ const chord=[[48,55,64],[45,52,60],[41,48,57],[43,50,59],[40,47,55],[45,52,60],[41,48,57],[43,50,59]][k]
+ note(chord[[0,1,2,1,2,1][j]],next,.052)
+ const m=[[76,79,81],[79,76,72],[74,76,77],[74,71,67],[71,74,79],[81,79,76],[77,76,74],[71,74,72]][k][j/2]
+ if(m){note(m,next,.085);note(m+12,next,.012)}
+ next+=.34;step++
+ }
+}
+setInterval(play,120)
+async function toggle(){
+ try{
+ if(!ctx){ctx=new AudioContext();next=0;await ctx.resume()}
+ else if(ctx.state==='running')await ctx.suspend()
+ else await ctx.resume()
+ music.textContent=ctx.state==='running'?'♫ Sound on':'♫ Sound off'
+ play()
+ }catch{music.hidden=true}
+}
+music.onclick=()=>{chosen=true;toggle()}
+function spark(burst=false){
+ if(reduced||document.hidden)return
+ for(let n=0;n<(burst?54:1);n++){
+ const el=document.createElement('i'),r=Math.random
+ el.textContent=['♥','✦','♡','❀'][n%4]
+ el.setAttribute('aria-hidden','true')
+ el.style.cssText='font-size:'+(12+r()*19)+'px;left:'+(burst?50:r()*97)+'%;top:'+(burst?51:102)+'%;color:'+['#f55188','#e99820','#e53678','#fff'][n%4]
+ document.body.append(el)
+ const x=(r()-.5)*(burst?105:18)
+ el.animate(burst?[{transform:'scale(.2)'},{transform:'translate('+x+'vw,-'+(10+r()*45)+'vh) rotate(150deg)',offset:.43},{transform:'translate('+x+'vw,56vh) rotate(410deg)',opacity:0}]:[{opacity:0},{opacity:.33,offset:.35},{transform:'translate('+x+'vw,-112vh) rotate(90deg)',opacity:0}],{duration:burst?1400+r()*1400:7400,delay:burst?r()*250:0}).finished.then(()=>el.remove())
+ }
+}
+setInterval(()=>spark(),620)
+parcel.onclick=()=>{
+ if(!chosen)toggle()
+ parcel.disabled=true
+ intro.classList.add('open')
+ spark(true)
+ setTimeout(()=>{
+ intro.hidden=true;main.hidden=false
+ wish.focus({preventScroll:true})
+ },reduced?0:1150)
+}
+document.querySelector('#cake').onclick=()=>wish.click()
 wish.onclick=()=>{
  wish.disabled=true
  document.body.classList.add('out')
- setTimeout(()=>{wish.disabled=false;letter.showModal()},matchMedia('(prefers-reduced-motion: reduce)').matches?0:580)
+ spark(true)
+ setTimeout(()=>{
+ main.hidden=true;letter.hidden=false
+ letter.querySelector('h2').focus({preventScroll:true})
+ },reduced?0:1280)
 }
-letter.onclose=()=>{document.body.classList.remove('out');wish.focus()}
+document.querySelector('#again').onclick=()=>{
+ letter.hidden=true;main.hidden=false;wish.disabled=false
+ document.body.classList.remove('out')
+ wish.focus({preventScroll:true})
+}
 </script></html>
